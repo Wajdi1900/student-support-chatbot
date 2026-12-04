@@ -1,0 +1,4 @@
+model,n_responses,n_timed,mean_generation_s,median_generation_s,sd_generation_s,min_generation_s,max_generation_s,mean_total_wait_s,mean_load_s,n_reloaded_during_run,mean_output_tokens,mean_tokens_per_s,mean_thinking_chars,n_with_error_or_warning,pct_format_ok,pct_auto_quotes_verified
+Qwen3.5-4B,30,30,305.54,147.45,381.13,32.65,1564.87,309.68,0.02,0,3813.13,14.22,13758.8,2,93.33,63.33
+Qwen3.5-9B,30,30,637.13,615.0,458.82,129.4,1316.67,641.28,0.02,0,4517.33,7.41,16580.4,0,100.0,73.33
+GPT-OSS-20B,30,30,12.49,10.34,9.54,2.31,39.3,16.63,0.02,0,156.83,15.65,131.37,0,100.0,76.67

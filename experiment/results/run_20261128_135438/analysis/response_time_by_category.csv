@@ -1,0 +1,13 @@
+model,category,count,mean,median
+GPT-OSS-20B,admissions,8,9.27,7.57
+GPT-OSS-20B,examinations,7,9.38,10.49
+GPT-OSS-20B,programme_structure,10,19.01,16.78
+GPT-OSS-20B,student_services,5,8.97,10.2
+Qwen3.5-4B,admissions,8,324.35,89.58
+Qwen3.5-4B,examinations,7,184.29,128.67
+Qwen3.5-4B,programme_structure,10,422.95,389.14
+Qwen3.5-4B,student_services,5,210.38,85.81
+Qwen3.5-9B,admissions,8,590.69,411.51
+Qwen3.5-9B,examinations,7,584.43,632.21
+Qwen3.5-9B,programme_structure,10,760.64,935.14
+Qwen3.5-9B,student_services,5,538.21,165.91

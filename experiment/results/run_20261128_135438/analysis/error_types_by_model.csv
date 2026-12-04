@@ -1,0 +1,7 @@
+error_type,GPT-OSS-20B,Qwen3.5-4B,Qwen3.5-9B
+contradicts_documents,1,0,0
+empty_or_cut_off,0,2,0
+format_not_followed,1,0,0
+missing_essential_info,0,1,2
+outside_knowledge_or_invented_rule,1,0,0
+wrong_fact_or_number,1,0,0

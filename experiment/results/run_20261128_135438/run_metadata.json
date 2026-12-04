@@ -1,0 +1,70 @@
+{
+  "run_started": "2026-11-28T12:54:38+00:00",
+  "mock": false,
+  "prompt_version": "v1",
+  "system_prompt_template": "You are a student-support assistant for Constructor University. Answer the student's question using ONLY the official documents provided below.\n\nRules:\n1. Use only information that appears in the documents. Do not use outside knowledge and do not guess.\n2. If the documents do not contain enough information to answer, reply exactly: \"{abstain}\" Do not add speculation or general advice.\n3. If the documents answer only part of the question, give the supported part and state clearly what is missing.\n4. Be concise and precise. Keep numbers, names, dates and conditions exactly as written in the documents.\n5. Every document excerpt below is labelled [doc_id, p. N]. Support your answer with sources: copy a short verbatim excerpt (at most 25 words) for each source, exactly as it appears in the document.\n\nOutput format (follow it exactly):\nANSWER: <your answer>\nSOURCES:\n- [doc_id, p. N] \"verbatim excerpt\"\nIf nothing in the documents supports an answer, write \"SOURCES: none\".\n\nDOCUMENTS:\n{context}\n",
+  "system_prompt_sha256": "e441092f98043c366e3f94d0cffc9bb5b2bb82ca8a325a1ff35f2debcc46cbcc",
+  "models": {
+    "qwen4b": {
+      "label": "Qwen3.5 4B (open-weight, Ollama)",
+      "short": "Qwen3.5-4B",
+      "provider": "ollama",
+      "kind": "open-weight",
+      "model_id": "qwen3.5:4b",
+      "think": true
+    },
+    "qwen9b": {
+      "label": "Qwen3.5 9B (open-weight, Ollama)",
+      "short": "Qwen3.5-9B",
+      "provider": "ollama",
+      "kind": "open-weight",
+      "model_id": "qwen3.5:9b",
+      "think": true
+    },
+    "gptoss": {
+      "label": "GPT-OSS 20B (open-weight, Ollama)",
+      "short": "GPT-OSS-20B",
+      "provider": "ollama",
+      "kind": "open-weight",
+      "model_id": "gpt-oss:20b",
+      "think": "low"
+    }
+  },
+  "ollama": {
+    "host": "http://localhost:11434",
+    "version": "0.40.18",
+    "temperature": 0.2,
+    "seed": 42,
+    "num_ctx": 20480,
+    "num_predict": 16000,
+    "keep_alive": "30m"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "python": "3.14.10",
+    "ram_total_gb": 34.0,
+    "cpu_cores_logical": 16,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB, 566.07"
+  },
+  "packages": {
+    "ollama": "0.6.3",
+    "pypdf": "7.1.1",
+    "pandas": "3.1.1",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0",
+    "psutil": "7.2.2"
+  },
+  "documents": [
+    {
+      "doc_id": "DSSB_MSc_handbook_2024",
+      "filename": "DSSB_MSc_handbook_2024.txt",
+      "pages_with_text": 51,
+      "sha256_of_text": "dc52dd04ca8b09ce4f595a8cd42f89a914930b95eeebc43e67a6ea1bd3fc75e6"
+    }
+  ],
+  "questions_file": "D:\\AI_Research Paper\\project_v3\\experiment\\questions.csv",
+  "n_questions": 30,
+  "timing_note": "latency_s = wall-clock per call; generation_s = Ollama total minus model-load time (use this one for response-time comparison); each model is warmed up first."
+}

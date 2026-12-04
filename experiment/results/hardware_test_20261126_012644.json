@@ -1,0 +1,168 @@
+{
+  "started": "2026-11-25T23:23:00",
+  "settings": {
+    "num_ctx": 20480,
+    "num_predict": 16000,
+    "temperature": 0.2,
+    "seed": 42
+  },
+  "criteria": {
+    "min_free_ram_gb": 0.75,
+    "max_experiment_hours": 4.0
+  },
+  "models": {
+    "qwen4b": {
+      "warm_up": {
+        "error": "",
+        "load_s": 10.951,
+        "total_s": 22.937,
+        "min_free_ram_gb": 16.01,
+        "max_swap_used_gb": 0.12,
+        "max_gpu_used_mb": 3694,
+        "memory_split": {
+          "model": "qwen3.5:4b",
+          "size_bytes": 4388867273,
+          "size_vram_bytes": 1885098474,
+          "size_gb": 4.39,
+          "vram_gb": 1.89,
+          "pct_in_gpu": 43.0,
+          "context_length": 20480
+        }
+      },
+      "calls": [
+        {
+          "question_id": "Q15",
+          "latency_s": 555.205,
+          "generation_s": 551.09,
+          "load_s": 0.019,
+          "input_tokens": 3056,
+          "output_tokens": 6461,
+          "tokens_per_s": 11.79,
+          "finish_reason": "stop",
+          "error": "",
+          "answer_chars": 410,
+          "thinking_chars": 23763,
+          "min_free_ram_gb": 15.94,
+          "max_swap_used_gb": 0.13,
+          "max_gpu_used_mb": 3723
+        },
+        {
+          "question_id": "Q13",
+          "latency_s": 932.801,
+          "generation_s": 928.687,
+          "load_s": 0.019,
+          "input_tokens": 2555,
+          "output_tokens": 10162,
+          "tokens_per_s": 10.97,
+          "finish_reason": "stop",
+          "error": "",
+          "answer_chars": 703,
+          "thinking_chars": 29231,
+          "min_free_ram_gb": 16.81,
+          "max_swap_used_gb": 0.13,
+          "max_gpu_used_mb": 3573
+        },
+        {
+          "question_id": "Q24",
+          "latency_s": 357.546,
+          "generation_s": 353.387,
+          "load_s": 0.032,
+          "input_tokens": 1373,
+          "output_tokens": 4678,
+          "tokens_per_s": 13.31,
+          "finish_reason": "stop",
+          "error": "",
+          "answer_chars": 902,
+          "thinking_chars": 16479,
+          "min_free_ram_gb": 16.66,
+          "max_swap_used_gb": 0.13,
+          "max_gpu_used_mb": 3550
+        }
+      ],
+      "median_generation_s": 551.1,
+      "estimated_hours_for_30_questions": 4.59,
+      "problems": [
+        "estimated 4.6 h for 30 questions (> 4.0 h)"
+      ],
+      "verdict": "PROBLEMS FOUND"
+    },
+    "qwen9b": {
+      "warm_up": {
+        "error": "",
+        "load_s": 13.526,
+        "total_s": 34.652,
+        "min_free_ram_gb": 15.73,
+        "max_swap_used_gb": 0.13,
+        "max_gpu_used_mb": 3516,
+        "memory_split": {
+          "model": "qwen3.5:9b",
+          "size_bytes": 6899871249,
+          "size_vram_bytes": 1673286122,
+          "size_gb": 6.9,
+          "vram_gb": 1.67,
+          "pct_in_gpu": 24.3,
+          "context_length": 20480
+        }
+      },
+      "calls": [
+        {
+          "question_id": "Q15",
+          "latency_s": 1052.189,
+          "generation_s": 1048.063,
+          "load_s": 0.021,
+          "input_tokens": 3056,
+          "output_tokens": 6707,
+          "tokens_per_s": 6.43,
+          "finish_reason": "stop",
+          "error": "",
+          "answer_chars": 691,
+          "thinking_chars": 21675,
+          "min_free_ram_gb": 15.49,
+          "max_swap_used_gb": 0.13,
+          "max_gpu_used_mb": 3566
+        },
+        {
+          "question_id": "Q13",
+          "latency_s": 1498.194,
+          "generation_s": 1494.042,
+          "load_s": 0.018,
+          "input_tokens": 2555,
+          "output_tokens": 9013,
+          "tokens_per_s": 6.05,
+          "finish_reason": "stop",
+          "error": "",
+          "answer_chars": 680,
+          "thinking_chars": 29010,
+          "min_free_ram_gb": 15.22,
+          "max_swap_used_gb": 0.13,
+          "max_gpu_used_mb": 3631
+        },
+        {
+          "question_id": "Q24",
+          "latency_s": 2965.455,
+          "generation_s": 2961.277,
+          "load_s": 0.012,
+          "input_tokens": 1373,
+          "output_tokens": 16000,
+          "tokens_per_s": 5.41,
+          "finish_reason": "length",
+          "error": "The model hit the output limit before finishing (OLLAMA_NUM_PREDICT). The answer may be empty or cut off - check the thinking text.",
+          "answer_chars": 0,
+          "thinking_chars": 60099,
+          "min_free_ram_gb": 14.59,
+          "max_swap_used_gb": 0.13,
+          "max_gpu_used_mb": 3739
+        }
+      ],
+      "median_generation_s": 1494.0,
+      "estimated_hours_for_30_questions": 12.45,
+      "problems": [
+        "at least one call returned an error or was cut off",
+        "estimated 12.5 h for 30 questions (> 4.0 h)"
+      ],
+      "verdict": "PROBLEMS FOUND"
+    }
+  },
+  "ram_total_gb": 34.0,
+  "free_ram_gb_at_start": 19.12
+}

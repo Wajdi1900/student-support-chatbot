@@ -1,0 +1,13 @@
+# Install with:  pip install -r requirements.txt
+# Versions are deliberately not pinned yet: after your first successful install, run
+#   pip freeze > requirements.lock.txt
+# and keep that file with your results so the experiment can be reproduced exactly.
+# (No OpenAI / Anthropic packages: this project uses only local models via Ollama.)
+streamlit
+ollama
+pypdf
+python-dotenv
+pandas
+openpyxl
+matplotlib
+psutil

@@ -1,0 +1,4 @@
+model,accuracy_n_scored,accuracy_mean,accuracy_sd,accuracy_median,accuracy_ci95_low,accuracy_ci95_high,pct_fully_correct,pct_incorrect,groundedness_n_scored,groundedness_mean,groundedness_sd,groundedness_median,groundedness_ci95_low,groundedness_ci95_high,pct_fully_supported,pct_unsupported
+Qwen3.5-4B,25,1.8,0.577,2.0,1.56,2.0,88.0,8.0,25,1.84,0.554,2.0,1.6,2.0,92.0,8.0
+Qwen3.5-9B,25,1.92,0.277,2.0,1.8,2.0,92.0,0.0,25,2.0,0.0,2.0,2.0,2.0,100.0,0.0
+GPT-OSS-20B,25,1.8,0.577,2.0,1.56,2.0,88.0,8.0,25,1.84,0.554,2.0,1.6,2.0,92.0,8.0

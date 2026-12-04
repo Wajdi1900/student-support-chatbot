@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+logs/*
+!logs/.gitkeep
+experiment/results/*/contexts/
+experiment/results/*/responses.*
+experiment/verification_report.md
+documents/

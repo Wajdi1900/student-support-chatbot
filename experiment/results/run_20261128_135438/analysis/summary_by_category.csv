@@ -1,0 +1,13 @@
+model,category,n,accuracy_mean,groundedness_mean,pct_fully_correct
+GPT-OSS-20B,admissions,6,2.0,2.0,100.0
+GPT-OSS-20B,examinations,6,2.0,2.0,100.0
+GPT-OSS-20B,programme_structure,9,1.556,1.556,77.8
+GPT-OSS-20B,student_services,4,1.75,2.0,75.0
+Qwen3.5-4B,admissions,6,1.667,1.667,83.3
+Qwen3.5-4B,examinations,6,2.0,2.0,100.0
+Qwen3.5-4B,programme_structure,9,1.667,1.778,77.8
+Qwen3.5-4B,student_services,4,2.0,2.0,100.0
+Qwen3.5-9B,admissions,6,2.0,2.0,100.0
+Qwen3.5-9B,examinations,6,1.833,2.0,83.3
+Qwen3.5-9B,programme_structure,9,1.889,2.0,88.9
+Qwen3.5-9B,student_services,4,2.0,2.0,100.0

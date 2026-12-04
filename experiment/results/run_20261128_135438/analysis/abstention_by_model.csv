@@ -1,0 +1,4 @@
+model,insufficient_n_scored,appropriate_abstentions,appropriate_abstention_rate_pct,answerable_n_scored,inappropriate_abstentions,inappropriate_abstention_rate_pct
+Qwen3.5-4B,5,5,100.0,25,0,0.0
+Qwen3.5-9B,5,5,100.0,25,0,0.0
+GPT-OSS-20B,5,5,100.0,25,0,0.0
